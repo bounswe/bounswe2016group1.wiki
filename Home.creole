@@ -1,6 +1,6 @@
 Welcome to the bounswe2016group1 wiki!
 
-Group Members
+**Group Members**
 *     Batuhan TUNA
 *     Elifnaz UTKUN 
 *     Güneykan ÖZGÜL
@@ -8,4 +8,5 @@ Group Members
 *     Mert ÇIKLA
 *     Selim ABENYAKAR
 *     Şahin BATMAZ
+*     Ufuk ALTUNBULAK
 
