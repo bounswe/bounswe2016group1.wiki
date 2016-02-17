@@ -2,6 +2,7 @@
 
 ## Who are we?
 We are a group of 8 students from Bogazici University, studying Computer Engineering.
+
 **Group Members**
 *     Batuhan TUNA
 *     Elifnaz UTKAN 
