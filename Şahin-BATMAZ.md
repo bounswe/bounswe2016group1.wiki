@@ -5,5 +5,3 @@ Github: [@Mavera07](https://github.com/Mavera07)
 My name is Şahin Batmaz. 
 I am 22 years old. 
 I like being in Bogazici University and Computer Engineering. 
-I am from Antalya. 
-I like going sport and cooking.
