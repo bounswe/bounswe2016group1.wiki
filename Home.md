@@ -14,4 +14,4 @@ We are a group of 8 students from Bogazici University, studying Computer Enginee
 * [Şahin Batmaz](Şahin-BATMAZ)
 
 ## What is this repository?
-This repository is a class project for our software engineering course. This repository will be utilized throughout the Spring and Fall 2016 semesters.
+This repository is a class project for our software engineering course. This repository will be utilized throughout the 2016 Spring and Fall semesters.
