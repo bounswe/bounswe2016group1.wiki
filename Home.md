@@ -4,14 +4,14 @@
 We are a group of 8 students from Bogazici University, studying Computer Engineering.
 
 **Group Members**
-*     Batuhan TUNA
-*     Elifnaz UTKAN 
-*     Güneykan ÖZGÜL
-*     Kaan Bulut TEKELİOĞLU
-*     Mert ÇIKLA
-*     Selim ABENYAKAR
-*     Şahin BATMAZ
-*     Ufuk ALTUNBULAK
+* [Batuhan Tuna](Batuhan-TUNA)
+* [Elifnaz Utkan](Elifnaz-UTKAN)
+* [Güneykan Özgül](Güneykan-ÖZGÜL)
+* [Kaan Bulut Tekelioğlu](Kaan-Bulut-TEKELİOĞLU)
+* [Mert Çıkla](Mert-ÇIKLA)
+* [Selim Abenyakar](Selim-ABENYAKAR)
+* [Ufuk Altunbulak](Ufuk-ALTUNBULAK)
+* [Şahin Batmaz](Şahin-BATMAZ)
 
 ## What is this repository?
 This repository is a class project for our software engineering course. This repository will be utilized throughout the Spring and Fall 2016 semesters.
