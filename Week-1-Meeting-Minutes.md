@@ -8,7 +8,7 @@ Participants: Batuhan Tuna, Selim Abenyakar, Elifnaz Utkan, Kaan Bulut Tekelioğ
 -We decide finding our missing members of our team until the next lecture.  
 -We talk about what will we do in our Wiki.  
 -We make some future plans.  
--We share the work that we need to do:
+-We share the work that we need to do:  
 * Elifnaz- Finding missing 2 members until the next lecture.  
 * Șahin- Taking meeting notes and preparing them for Wiki.  
 * Kaan- Constructing wiki page.  
