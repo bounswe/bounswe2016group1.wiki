@@ -9,7 +9,7 @@
 * [Şahin Batmaz](Şahin-BATMAZ)
 
 ### Github Documentation
-* [Git Versioning System](Git-Versioning-System)
+* [Git Versioning System](Git-Versioning-System-Basics)
 * [Issue Tracker](Issue-Tracker)
 
 ### Meeting Minutes
