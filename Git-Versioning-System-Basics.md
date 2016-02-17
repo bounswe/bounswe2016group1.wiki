@@ -1,5 +1,3 @@
-## Git Versioning System Basics
-
 ### Getting a Git Repository
 
 * git-init  - Create an empty Git repository or reinitialize an existing one
