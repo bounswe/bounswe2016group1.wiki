@@ -8,7 +8,7 @@ We customized the issue tracker of this repository by adding some labels that ma
 
 * **required**: This label is should be used if you think some of the required things with the project are missing.
 
-* ** info **: If you created the new issue just to give information about something related with the project or repository, this label should be used.
+* **info**: If you created the new issue just to give information about something related with the project or repository, this label should be used.
 
 
 ***
