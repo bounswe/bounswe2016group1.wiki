@@ -9,8 +9,8 @@
 * [Şahin Batmaz](Şahin-BATMAZ)
 
 ### Github Documentation
-* Git Versioning System
-* Issue Tracker
+* [Git Versioning System](Git-Versioning-System)
+* [Issue Tracker](Issue-Tracker)
 
 ### Meeting Minutes
-* Week 1
+* [Week 1](Week-1-Meeting-Minutes)
