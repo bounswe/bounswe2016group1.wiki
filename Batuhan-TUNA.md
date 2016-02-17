@@ -3,3 +3,5 @@ I'm a junior student in Computer Engineering department of Boğaziçi University
 E-Mail: [batu.tuna5@gmail.com](mailto:batu.tuna5@gmail.com)
 
 [Linkedin](https://www.linkedin.com/in/batuhan-tuna-3218b185)
+
+Github: [@batuhantuna](https://github.com/batuhantuna)
