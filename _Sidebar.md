@@ -7,3 +7,10 @@
 * [Selim Abenyakar](Selim-ABENYAKAR)
 * [Ufuk Altunbulak](Ufuk-ALTUNBULAK)
 * [Şahin Batmaz](Şahin-BATMAZ)
+
+### Github Documentation
+* Git Versioning System
+* Issue Tracker
+
+### Meeting Minutes
+* Week 1
