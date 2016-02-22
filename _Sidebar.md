@@ -7,6 +7,7 @@
 * [Selim Abenyakar](Selim-ABENYAKAR)
 * [Ufuk Altunbulak](Ufuk-ALTUNBULAK)
 * [Şahin Batmaz](Şahin-BATMAZ)
+* [Taha Küçükkatırcı](Taha-Küçükkatırcı)
 
 ### Github Documentation
 * [Git Versioning System](Git-Versioning-System-Basics)
