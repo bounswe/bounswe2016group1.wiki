@@ -12,6 +12,7 @@ We are a group of 8 students from Bogazici University, studying Computer Enginee
 * [Selim Abenyakar](Selim-ABENYAKAR)
 * [Ufuk Altunbulak](Ufuk-ALTUNBULAK)
 * [Şahin Batmaz](Şahin-BATMAZ)
+* [Taha Küçükkatırcı](Taha-Küçükkatırcı)
 
 ## What is this repository?
 This repository is a class project for our software engineering course. This repository will be utilized throughout 2016 Spring and Fall semesters.
