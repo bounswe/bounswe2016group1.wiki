@@ -4,8 +4,10 @@ Scrum is a very useful method to plan the project and maintain it by reducing th
 
 **How to reduce complexity?**
 
-Scrum makes developers' lives easier by its a few useful features.
- 
+Scrum makes developers' lives easier by its a few useful features. These features are actually aimed to let the team members to monitor and analyze the development process. 
+
+**Some Features of Scrum **
+
 Firstly, all possible features are being determined in the Product Backlog and then the requested ones by the end-user are left in the Release Backlog. The user stories are divided into several sprints to achieve the goal in a determined time.
 
 The sprint backlog is a very well designed and useful structure to be used in the work. It puts every work to be done in order and determines which part will be completed when, by whom etc. So it prevents the group to be lost in different parts of project at a time. 
