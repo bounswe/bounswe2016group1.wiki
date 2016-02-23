@@ -1,6 +1,5 @@
 ### People
 * [Batuhan Tuna](Batuhan-TUNA)
-* [Elifnaz Utkan](Elifnaz-UTKAN)
 * [Güneykan Özgül](Güneykan-ÖZGÜL)
 * [Kaan Bulut Tekelioğlu](Kaan-Bulut-TEKELİOĞLU)
 * [Mert Çıkla](Mert-ÇIKLA)
