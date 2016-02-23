@@ -12,6 +12,7 @@
 ### Github Documentation
 * [Git Versioning System](Git-Versioning-System-Basics)
 * [Issue Tracker](Issue-Tracker)
+* [Scrum](SCRUM)
 
 ### Meeting Minutes
 * [Week 1](Week-1-Meeting-Minutes)
