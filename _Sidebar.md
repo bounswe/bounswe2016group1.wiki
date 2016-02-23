@@ -14,6 +14,7 @@
 * [Issue Tracker](Issue-Tracker)
 * [Scrum](SCRUM)
 * [Patrick Lencioni](Five-Dysfunctions-Of-a-Team) 
+* [Useful Links](Some-Useful-Links-on-Basics-of-a-Team)
 
 ### Meeting Minutes
 * [Week 1](Week-1-Meeting-Minutes)
