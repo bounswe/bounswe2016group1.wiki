@@ -6,7 +6,7 @@ Scrum is a very useful method to plan the project and maintain it by reducing th
 
 Scrum makes developers' lives easier by its a few useful features. These features are actually aimed to let the team members to monitor and analyze the development process. 
 
-**Some Features of Scrum **
+**Some Features of Scrum**
 
 Firstly, all possible features are being determined in the Product Backlog and then the requested ones by the end-user are left in the Release Backlog. The user stories are divided into several sprints to achieve the goal in a determined time.
 
