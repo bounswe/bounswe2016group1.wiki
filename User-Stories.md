@@ -1,4 +1,4 @@
-*As a vegan, I want to know If a place has vegan option so that I can eat there.
+* As a vegan, I want to know If a place has vegan option so that I can eat there.
 
 2)As a person concerned about my health, I want to know which nutrients are in my food so that I won't
 
