@@ -1,43 +1,43 @@
-*Searching & comparing foods
+* Searching & comparing foods
 
-*Ingredients of foods
+* Ingredients of foods
 
-*Recipes
+* Recipes
 
-*User's favorites
+* User's favorites
 
-*User comments & suggestions
+* User comments & suggestions
 
-*Favorite restaurants 
+* Favorite restaurants 
 
-*Restaurant critics
+* Restaurant critics
 
-*Sort foods by food type
+* Sort foods by food type
 
-*Sort foods in accordance with different age intervals
+* Sort foods in accordance with different age intervals
 
-*Sort foods by meal time
+* Sort foods by meal time
 
-*Sort foods by its weight/calories
+* Sort foods by its weight/calories
 
-*Suggestions from chefs
+* Suggestions from chefs
 
-*Tips on cooking
+* Tips on cooking
 
-*Daily tip
+* Daily tip
 
-*Daily needs calculator
+* Daily needs calculator
 
-*Caloric ratio analysis
+* Caloric ratio analysis
 
-*Diet track
+* Diet track
 
-*Healthy life advices from doctors,experts etc.
+* Healthy life advices from doctors,experts etc.
 
-*Relative pricing
+* Relative pricing
 
-*Events nearby
+* Events nearby
 
-*Foods/drink pairs which go well together
+* Foods/drink pairs which go well together
 
-*Local suggestions to the users
+* Local suggestions to the users
