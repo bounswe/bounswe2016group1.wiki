@@ -1,8 +1,6 @@
 * As a vegan, I want to know If a place has vegan option so that I can eat there.
 
-* As a person concerned about my health, I want to know which nutrients are in my food so that I won't
-
-be consuming food that is bad for health.
+* As a person concerned about my health, I want to know which nutrients are in my food so that I won't be consuming food that is bad for health.
 
 * As a person concerned about my weight, I want to know about calories of my food so that I can keep track of my calories.
 
@@ -12,9 +10,7 @@ be consuming food that is bad for health.
 
 * As an avid social media user, I want to be able to share what I ate on social media so that other people can see it.
 
-* As an absent minded person, I want to be able to view my history of consumption so that I can tell people what I ate when I am asked
-
-* As a vegeterian, I want to know If a place has vegeterian options so that I can eat there.
+* As an absent minded person, I want to be able to view my history of consumption so that I can tell people what I ate when I am asked.
 
 * As a choosy eater, I want to know If a place serves food other than food that I don't like, so that I can eat there. 
 
@@ -22,25 +18,23 @@ be consuming food that is bad for health.
 
 * As a person who is not spontaneous, I want to be able to be able to explore the servers, the food, and see the information about the food so that I can plan to eat somewhere reasonable.
 
-* As a pregnant, I want to see
+* As a pregnant, I want to see the foods that may be harmful for the baby so that i can eliminate them.
 
-* As a religious man, halal food
+* As an outsider, I want to find local food 
 
-* As a outsider, I want to find local food 
+* As a restaurant owner, I want to get feedback from customers so that we can get better.
 
-* As a restaurant owner, I want to get feedback from customers
+* As a person who cannot decide easily, I want recommendations according to my previous consumptions so that i can easily decide what to eat.
 
-* As a person who cannot decide easily, I want recommendations
+* As a student, i want to see the price of the foods beforehand so that i don't have to spend too much money.
 
-* As a student, cheap food
+* As a curious person, I want recommendations about foods I haven’t tasted before so that i can taste different meals.
 
-* As a curious person, I want recommendations about foods I haven’t tasted before.
+* As a bodybuilder, I want to find restaurant with high protein menus so that i can go to those restaurant and eat from there.
 
-* As a bodybuilder, I want to find restaurant with high protein menus
+* As a person with limited time, I want to see serving time of restaurants so that i will not spend too much time on eating.
 
-* As a person with limited time, I want to see serving time of restaurants
-
-* As a restaurant owner, check other restaurants
+* As a restaurant owner, i want to check other restaurants so that i can make a comparison with our foods.
 
 * As a tourist, I want to see best-voted restaurants of visited place
 
