@@ -20,8 +20,6 @@
 
 * As a pregnant, I want to see the foods that may be harmful for the baby so that i can eliminate them.
 
-* As an outsider, I want to find local food 
-
 * As a restaurant owner, I want to get feedback from customers so that we can get better.
 
 * As a person who cannot decide easily, I want recommendations according to my previous consumptions so that i can easily decide what to eat.
@@ -36,32 +34,30 @@
 
 * As a restaurant owner, i want to check other restaurants so that i can make a comparison with our foods.
 
-* As a tourist, I want to see best-voted restaurants of visited place
+* As a tourist, I want to see best-voted restaurants of visited place so that i won't go to the restaurants with bad foods.
 
-* As a tourist, I want to find restaurants who serve in my language in the abroad
+* As a tourist, I want to find restaurants who serve in my language in the abroad so that i can give orders easily.
  
-* As a person who prefers to pay with credit card, 
+* As a person who prefers to pay with credit card, i want to see the payment options of the restaurant so that i can know if i can pay with my credit card.
 
-* As a gourmet, I want to see most preferred food of a specific restaurant
+* As a gourmet, I want to see most preferred food of a specific restaurant so that i can try those foods. 
 
-* As a food server, I want to create a profile and give the description of the food I serve
+* As a food server, I want to create a profile and give the description of the food I serve so that people can see our foods easily without coming to the restaurant.
 
-* As a tourist, I want to see best restaurants of a specific food
+* As an ordinary user, I want to filter restaurants according to many criterias I choose so that i don't see the foods that does not meet my conditions.
 
-* As a regular user, I want to filter restaurants according to many criterias I choose
+* As a regular user, I want to tag, comment and rate the foods so that other people can benefit from my experience. 
 
-* As a regular user, I want to tag, comment and rate food
+* As a regular user, I want to post media while commenting so that i can describe what i mean in a more efficient way.
 
-* As a regular user, I want to post media while commenting
+* As a regular user, I want to indicate as “I ate that” so that 
 
-* As a regular user, I want to indicate as “I ate that”
+* As a guy who cannot speak a foreign language, I want to reach the app in my language so that i can understand the content.
 
-* As a guy who cannot speak a foreign language, I want to reach the app in my language
+* As a user, I want to use tags to easily filter while choosing and through recommendations so that i don't see the foods that i dpn'T prefer.
 
-* As a user, I want to use tags to easily filter while choosing and through recommendations
+* As a restaurant owner, I want to answer to the comments made about my restaurant so that user can know our thoughts about their comments.
 
-* As a restaurant owner, I want to answer to the comments made about my restaurant
+* As a Android user, I want to reach the app on my phone easily so that i can use it outside the home.
 
-* As a Android user, I want to reach the app on my phone easily
-
-* As a user, I want to reach the app on the web.
+* As a user, I want to reach the app on the web so that i can use the app without installing it.
