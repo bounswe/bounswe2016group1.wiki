@@ -21,3 +21,4 @@
 ### Project 
 * [User Stories](User Stories)
 * [Themes/Features](List of Themes and Features)
+* [Personas](Personas)
