@@ -19,3 +19,5 @@
 * [Week 1](Week-1-Meeting-Minutes)
 
 ### Project 
+* [User Stories](User Stories)
+
