@@ -19,6 +19,9 @@
 * [Week 1](Week-1-Meeting-Minutes)
 
 ### Project 
-* [User Stories](User Stories)
+* [Project Description](Project Description)
 * [Themes/Features](List of Themes and Features)
 * [Personas](Personas)
+* [User Stories](User Stories)
+
+
