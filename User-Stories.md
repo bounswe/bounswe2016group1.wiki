@@ -79,7 +79,7 @@ This part contains the user stories about interaction of the people with each ot
 
 **Acceptance Criterias**  
   
-** Users will be rate food as well as the servers. (Get the correct average and show it.)  
+** Users will rate food as well as the servers. (Get the correct average and show it.)  
 - Verify with scale 1 to 10 where sample size is 100 for 10 times.  
 - Verify with 10 different foods in a server.  
 - Verify with 10 different servers.  
