@@ -22,3 +22,21 @@ Eddie is 17 years old. He is a high school student. He has an allergic metabolis
 which doesn't cause allergic symptoms. However, Eddie's mother is working in a company and she can't always prepare food for him.
 
 In lunch breaks, he wants to eat food outside. So, he should find out which restaurants have the foods that don't cause allergic reactions to him. He needs to view ingredients of foods. Also, he wants to save these restaurants and foods so that he can come and eat again. He wants to share these restaurants with other allergic people so that they don't suffer. Also, because of he has limited time in lunch break, he should go to restaurant which are near of him. So, he doesn't want information about far restaurants.
+
+#Gym Goer
+### Jon 
+
+<img src="https://igcdn-photos-e-a.akamaihd.net/hphotos-ak-xpt1/t51.2885-15/s640x640/sh0.08/e35/c151.0.777.777/12555966_1661735510782956_1299813886_n.jpg" width="300">
+
+Jon is 25 years old. He goes to gym frequently and he is an expert on his field. He believes nutrition plays a huge role in being fit. Lowering your body fat percentage is something you can't achieve by working out and exercising only he says. He pays a lot of attention to the nutritional values of the foods he eats.
+
+Eating outside is very difficult for Jon except the cheat days. Most of the time he doesn't know about the nutritional information of the foods he eats outside so he can't be sure if he has taken essential nutrients for his body. Also Jon tracks his calories on a daily basis. Without knowing the calories of the foods he eats he is obliged to make estimates and can't be accurate sometimes. He wants to see nutritional information about foods and their calories.
+
+#Vegan
+### Timothy
+
+<img src="http://www.informedmeateater.com/wp-content/uploads/2013/12/m-shieff-vegan-breakfast.png" width="400"> 
+
+Timothy is 27 years old. He is following a vegan diet. After watching documentaries such as earthlings, cowspiracy and seaspiracy he decided to go vegan. He is against the suffering and exploitation of animals, that's why he uses cruelty free products only. 
+
+Timothy is tired of making his own food and carrying around some snacks when he goes out. He is also tired of manually searching for vegan foods in restaurants. He uses some apps to find vegan restaurants but he still struggles to find something to eat when he goes out with his non vegan friends. He wishes for a platform that would immediately shows vegan options in a certain place. Sharing the places he found with other vegans would be great he says.
