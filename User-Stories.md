@@ -77,7 +77,7 @@ This part contains the user stories about interaction of the people with each ot
 * As a user, I want to reach the app on the web so that I can use the app without installing it.
 
 
-**Acceptance Criteria**  
+**Acceptance Criterias**  
   
 ** Users will be rate food as well as the servers. (Get the correct average and show it.)  
 - Verify with scale 1 to 10 where sample size is 100 for 10 times.  
