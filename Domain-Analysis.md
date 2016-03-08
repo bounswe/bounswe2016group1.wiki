@@ -5,7 +5,7 @@ Features
 *	Uses tags to identify the food
 *	Food-servers can add basic information to their page
 *	Allows users to rate and review food-servers
-*	Categorizes restaurants and sorts by user grades and popularity
+*	Categorizes restaurants and shows user grades and popularity
 *	Allows searches for specialized food i.e. vegan, allergies
 *	Available on web, iOS and android  
 
