@@ -14,7 +14,7 @@ Participants: Batuhan Tuna, Selim Abenyakar, Mert Çıkla , Taha Küçükkatırc
 -We decided on a regular meeting time which is 7.30 pm Wednesdays.  
 
 * Kaan : 2 personas - food servers, dietitian  
-* Batuhan : 2 personas - allergic  
+* Batuhan : 2 personas - allergic, food critic  
 * Selim : 2 personas - gym goer, vegan  
 * Güneykan : user stories  
 * Taha : features  
