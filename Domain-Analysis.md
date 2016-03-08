@@ -1,19 +1,35 @@
-***[fooducate](www.fooducate.com)***  
+***[Foursquare](www.foursquare.com)***  
 
 Features  
 *	Helps you find nearby restaurants
-*	Shows the best dishes of nearby restaurants	
-*	
-*	
-*	
-*	  
+*	Uses tags to identify the food
+*	Food-servers can add basic information to their page
+*	Allows users to rate and review food-servers
+*	Categorizes restaurants and sorts by user grades and popularity
+*	Allows searches for specialized food i.e. vegan, allergies
+*	Available on web, iOS and android  
 
 Differences  
-*	
-*	
-*	
-*	  
+*	Does not have a feature that enable users to track calories
+*	Does not track nutrition information about food
+*	Does not record history of food eaten
 
+***
+
+***[Zomato](www.zomato.com)***  
+
+Features  
+*	Helps you find nearby restaurants
+*	Food-servers can add basic information to their page
+*	Allows users to rate and review food-servers
+*	Categorizes restaurants and sorts by user grades and popularity
+*	Available on web, iOS and android  
+
+Differences  
+*	Does not differentiate specialized food i.e. vegan, allergies
+*	Does not have a feature that enable users to track calories
+*	Does not track nutrition information about food
+*	Does not record history of food eaten
 
 ***
 
@@ -62,11 +78,11 @@ Features
 *	Records history of food eaten
 *	Uses tags to identify the food
 *	Shows detailed nutrition information for each food
-*       Gives option to search foods with a particular benefit i.e. good/bad for heart disease
-*       Shows information about specialized food i.e. vegan, allergies
+*	Gives option to search foods with a particular benefit i.e. good/bad for heart disease
+*	Shows information about specialized food i.e. vegan, allergies
 *	Available on web, iOS and android  
 
 Differences  
 *	Does not help to find nearby restaurants
 *	Does not have any food-server integration to the system
-*       Does not have a social system that lets users interact
+*	Does not have a social system that lets users interact
