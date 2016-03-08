@@ -100,5 +100,11 @@ This part contains the user stories about interaction of the people with each ot
 ** Localization must be handled for alternative languages.    
 - Verify with 5 different natives for each of the most popular 5 languages in the world.  
 - Verify that there are 40 language options which are consistent with google translate.  
+  
+** There must be  favorite food and server areas of a user in the main page of the user.  
+- Verify that a customer can have 10 foods in the favorite foods area.  
+- Verify that a customer can have 10 servers in the favourite servers area.
+
+  
 
 ***
