@@ -16,13 +16,13 @@ This  part contains the user stories that are heavily on the foods, that is, wha
 
 * As a choosy eater, I want to know If a place serves food other than food that I don't like, so that I eat from there. 
 
-* As a bodybuilder, I want to see the protein and fat percentage of the foods so that i can prefer the foods with high protein.
+* As a bodybuilder, I want to see the protein and fat percentage of the foods so that I can prefer the foods with high protein.
 
-* As a gourmet, I want to see the most preferred food of a specific restaurant so that i can try those foods. 
+* As a gourmet, I want to see the most preferred food of a specific restaurant so that I can try those foods. 
 
-* As a user, I want to use tags to easily filter while choosing and through recommendations so that i don't see the foods that i don't prefer.
+* As a user, I want to use tags to easily filter while choosing and through recommendations so that I don't see the foods that i don't prefer.
 
-* As an ordinary user, I want to filter restaurants according to many criterias I choose in my profile so that i don't see the foods that does not meet my conditions.
+* As an ordinary user, I want to filter restaurants according to many criterias I choose in my profile so that I don't see the foods that does not meet my conditions.
 
 **Social Interaction**
 
@@ -48,32 +48,32 @@ This part contains the user stories about interaction of the people with each ot
 
 **Extra**
 
-* As an absent minded person, I want to be able to view my history of consumption so that I can track of what i ate during a certain time interval.
+* As an absent minded person, I want to be able to view my history of consumption so that I can track of what I ate during a certain time interval.
 
 * As a person who is not spontaneous, I want to be able to explore the servers, the food, and see the information about the food so that I can plan to eat somewhere reasonable.
 
-* As a person who cannot decide easily, I want recommendations according to my previous consumptions so that i can easily decide what to eat.
+* As a person who cannot decide easily, I want recommendations according to my previous consumptions so that I can easily decide what to eat.
 
-* As a student, i want to see the price of the foods beforehand so that i don't have to spend too much money.
+* As a student, I want to see the price of the foods beforehand so that i don't have to spend too much money.
 
 * As a curious person, I want recommendations about foods I haven’t eaten before so that i can taste different meals.
 
-* As a person with limited time, I want to see the average serving time of restaurants so that i will not spend too much time on eating.
+* As a person with limited time, I want to see the average serving time of restaurants so that I will not spend too much time on eating.
 
-* As a restaurant owner, i want to check other restaurants' profiles so that i can make a comparison with ourselves.
+* As a restaurant owner, i want to check other restaurants' profiles so that I can make a comparison with ourselves.
 
-* As a tourist, I want to see best-voted restaurants of a visited place so that i won't go to the restaurants with bad foods.
+* As a tourist, I want to see best-voted restaurants of a visited place so that I won't go to the restaurants with bad foods.
 
-* As a tourist, I want to find restaurants who serve in my language in the abroad so that i can give orders easily.
+* As a tourist, I want to find restaurants who serve in my language in the abroad so that I can give orders easily.
  
-* As a person who prefers to pay with credit card, i want to see the payment options of the restaurant so that i can know if i can pay with my credit card.
+* As a person who prefers to pay with credit card, I want to see the payment options of the restaurant so that I can know if i can pay with my credit card.
 
-* As a guy who cannot speak a foreign language, I want to reach the app in my language so that i can understand the content.
+* As a guy who cannot speak a foreign language, I want to reach the app in my language so that I can understand the content.
 
 **Environment**
 
-* As an Android user, I want to reach the app on my phone easily so that i can use it outside the home.
+* As an Android user, I want to reach the app on my phone easily so that I can use it outside the home.
 
-* As a user, I want to reach the app on the web so that i can use the app without installing it.
+* As a user, I want to reach the app on the web so that I can use the app without installing it.
 
 ***
