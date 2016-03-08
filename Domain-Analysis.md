@@ -16,7 +16,6 @@ Differences
 
 ***[Foodspotting](http://www.foodspotting.com/)***  
 Features  
-
 *	Helps you find nearby restaurants
 *	Records history of food eaten
 *	Shows the best dishes of nearby restaurants
@@ -24,7 +23,6 @@ Features
 *	Uses tags to identify the food
 *	Available on web, iOS and android
 Differences  
-
 *	Does not have any health or nutrition related features
 *	Does not have any food-server integration to the system
 *	Does not differentiate specialized food i.e. vegan, allergies
