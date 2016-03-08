@@ -76,4 +76,29 @@ This part contains the user stories about interaction of the people with each ot
 
 * As a user, I want to reach the app on the web so that I can use the app without installing it.
 
+
+**Acceptance Criterias**  
+  
+* Users will be rate food as well as the servers. (Get the correct average and show it.)  
+- Verify with scale 1 to 10 where sample size is 100 for 10 times.  
+- Verify with 10 different foods in a server.  
+- Verify with 10 different servers.  
+  
+* The user should be able to view their history of consumption.  
+- Verify with history size 30 for 10 customers.  
+- Verify with consumptions over 1 year where history size is not exceeded.  
+  
+* The user should be able to share with other users as well as social media.    
+- Verify that one can share a food/server with 10 customers.  
+- Verify that one can share 10 foods/servers with 1 customer.  
+- Verifty that one can share a food/server through Facebook , Twitter and Instagram.  
+  
+* The application must have a web and mobile client (android).  
+- Verify that the application works 3 different browsers through 10 computers where the Internet connection points are different.  
+- Verify that the application works on the best 5 android phone brands for their best 3 phone models.  
+  
+* Localization must be handled for alternative languages.    
+- Verify with 5 different natives for each of the most popular 5 languages in the world.  
+- Verify that there are 40 language options which are consistent with google translate.  
+
 ***
