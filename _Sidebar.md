@@ -4,7 +4,6 @@
 * [Kaan Bulut Tekelioğlu](Kaan-Bulut-TEKELİOĞLU)
 * [Mert Çıkla](Mert-ÇIKLA)
 * [Selim Abenyakar](Selim-ABENYAKAR)
-* [Ufuk Altunbulak](Ufuk-ALTUNBULAK)
 * [Şahin Batmaz](Şahin-BATMAZ)
 * [Taha Küçükkatırcı](Taha-Küçükkatırcı)
 
