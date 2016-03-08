@@ -1,6 +1,5 @@
 ***[fooducate](www.fooducate.com)***  
 Features  
-
 *	Tracks what you eat, your activities, your progress and goals
 *	Database to find healthiest foods
 *	Categorizes food and sorts by user grades, popularity and calories
@@ -9,7 +8,6 @@ Features
 *	Available on web, iOS and android
 *	Users can share a recipe on the site and others can comment and rate it
 Differences  
-
 *	Does not help you find nearby restaurants
 *	Does not have any food-server integration to the system
 *	Does not differentiate specialized food i.e. vegan, allergies
