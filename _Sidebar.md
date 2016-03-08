@@ -18,6 +18,7 @@
 
 ### Meeting Minutes
 * [Week 1](Week-1-Meeting-Minutes)
+* [Week 2](Week-2-Meeting-Minutes)
 
 ### Project 
 * [Project Description](Project Description)
