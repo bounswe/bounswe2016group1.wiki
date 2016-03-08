@@ -13,7 +13,7 @@
 *	Does not record history of food eaten
 *	Does not use tags to easily identify certain foods  
 
-***Foodspotting***  
+***[Foodspotting](http://www.foodspotting.com/)***  
 
 *	Helps you find nearby restaurants
 *	Records history of food eaten
