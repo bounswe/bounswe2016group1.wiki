@@ -1,7 +1,7 @@
 Date : 07.03.2016  
 Start time : 5.14 pm  
 End time : 6.28 pm  
-Participants: Batuhan Tuna, Selim Abenyakar, Elifnaz Utkan, Kaan Bulut Tekelioğlu, Güneykan Özgül, Șahin Batmaz.  
+Participants: Batuhan Tuna, Selim Abenyakar, Mert , Taha , Kaan Bulut Tekelioğlu, Güneykan Özgül, Șahin Batmaz.  
 
 
 -We skipped through the project and talked about the structure we are going to build.
