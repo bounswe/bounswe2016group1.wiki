@@ -1,4 +1,4 @@
-***fooducate***  
+***[fooducate](www.fooducate.com)***  
 
 *	Tracks what you eat, your activities, your progress and goals
 *	Database to find healthiest foods
