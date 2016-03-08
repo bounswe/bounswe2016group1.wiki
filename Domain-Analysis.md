@@ -1,4 +1,4 @@
-http://www.fooducate.com/
+### http://www.fooducate.com/
 *	Tracks what you eat, your activities, your progress and goals.
 *	Database to find healthiest foods
 *	Categorizes food and sorts by user grades, popularity and calories.
@@ -12,7 +12,7 @@ http://www.fooducate.com/
 *	Does not differentiate specialized food i.e. vegan, allergies.
 *	Does not record history of food eaten.
 *	Does not use tags to easily identify certain foods.
-http://www.foodspotting.com/find/in/Istanbul-%C4%B0stanbul-Turkey
+### http://www.foodspotting.com/find/in/Istanbul-%C4%B0stanbul-Turkey
 *	Helps you find nearby restaurants
 *	Records history of food eaten
 *	Shows the best dishes of nearby restaurants
