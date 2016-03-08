@@ -2,7 +2,7 @@
 
 **Foods**
 
-This  part contains the user stories that are heavily on the foods, that is, what user wants to see about menus, ingredients, options etc.  
+This  part contains the user stories that are heavily on the foods, that is, what user wants to see about menus, options(vegan, diet etc), ingredients of the foods etc.  
 
 * As a vegan, I want to know If a place has vegan option so that I can eat from that place comfortably.
 
