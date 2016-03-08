@@ -2,7 +2,8 @@
 Our analysis shows that there is not a single software solution that have the functional capacity to solve food related problems of 
 *	Search for a food nearby that has some particular properties
 *	Track that food and nutritional benefits it has
-*	Socially interact with the system by rating, writing reviews and commenting.
+*	Socially interact with the system by rating, writing reviews and commenting.  
+
 As of today users have to use multiple applications to handle all of these issues even though there is clear demand as all the issues 
 have been tackled many times but they have never been combined. Our aim is to provide these features within a software that handles all of the problems mentioned.
 
