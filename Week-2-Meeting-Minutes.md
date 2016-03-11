@@ -8,7 +8,7 @@ Participants: Batuhan Tuna, Selim Abenyakar, Mert Çıkla , Taha Küçükkatırc
 -Selim and Taha had worked on it earlier and we examined what they did.  
 -We searched on the Internet for similar projects to get some ideas.  
 -We shaped 36 user stories for the project.  
--We talked on other requirements which are personas, acceptance criterias, features and domain analysis.  
+-We discussed about other requirements which are personas, acceptance criterias, features and domain analysis.  
 -We shared the work that we must do.  
 -We decided to finish the current work until 10 pm 8 March.  
 -We decided on a regular meeting time which is 7.30 pm Wednesdays.  
