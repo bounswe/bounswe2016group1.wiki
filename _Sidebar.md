@@ -17,9 +17,9 @@
 * [Useful Links](Some-Useful-Links-on-Basics-of-a-Team)
 
 ### Meeting Minutes
-* [Week 1](Week-1-Meeting-Minutes)
-* [Week 2](Week-2-Meeting-Minutes)
-* [Meeting 4](Meeting 4)
+* [Meeting 1](Week-1-Meeting-Minutes)
+* [Meeting 2](Week-2-Meeting-Minutes)
+* [Meeting 3](Meeting 3)
 
 ### Project 
 * [Project Description](Project Description)
