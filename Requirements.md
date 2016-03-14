@@ -1,20 +1,39 @@
 1- The application shall give users opportunity to see the nutritients of the foods.
-1.1 The application shall let the user to see the total amount of calories a food contains.
-1.2 Protein, fat percentage
+
+ 1.1 The application shall let the user to see the total amount of calories a food contains.
+
+ 1.2 Protein, fat percentage
+
+2-
+
 3- The application shall have a filtering option.
+
   3.1 Vegan filter
+
   3.2 allergan filter
+
   3.3 price
+
   3.4 serving time
+
   3.5 food type
-4- The application shall search 
-5- Compare 
+
+4- The application shall search
+ 
+5- Compare
+ 
 6- The application shall enable users to comment 
-   6.1 Media option
+   
+6.1 Media option
+
    6.2 Reply the comments
+
    6.3 The sytem shall prevent users who haven't eat from a restarurant from commenting about that restarurant 
+
 7- The application shall suggest foods
+
 8-The application shall favorite foods 
+
 9-When a property is selected, the system shall sort the foods in accordance with that property.
    9.1 calories
    9.2 rate
