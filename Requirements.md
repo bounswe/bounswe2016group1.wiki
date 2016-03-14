@@ -6,7 +6,6 @@
  1.2 The application shall show the protein percentage of a food.
 
  1.3 The application shall show the fat percentage of a food.
-
 ***
 2- The application shall have a filtering option according to the specified criteria.
 
