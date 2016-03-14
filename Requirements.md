@@ -1,4 +1,23 @@
-***
+# Glossary  
+* **Application:** The system will be developed later by the team.
+* **Users:** The people who will use that application. (Both restaurant owners and regular people)
+* **Percentage:** Hundred times of the value of amount of the specified matter divided to other matters in the food.
+* **Filtering:** The system which only shows the restaurants or foods which are related the specified word or property.
+* **Vegan Option:** The option that prevents showing the foods which contains matters of animal origin.
+* **Nutritient:** Matters which are contained by the specified food.
+* **Serving Time:** Average time which is needed for the food to be prepared and serviced.
+* **Food Comparison:** The feature which allows the user to show multiple foods' nutritients, calories, prices and service time. 
+* **Comment:** Written posts which will be placed under foods' and restaurants' page by the users related to these.
+* **Media:** Pictures and videos related to the food or restaurant.
+* **Eating(Consumption) History:** The time sorted list of what the user has eaten before.
+* **Profile:** Unique pages which show information about the user or the restaurant.
+* **Favorites:** The list of selected restaurants and foods which are added by the user.
+* **Social Media Integration:** Benefiting legally from the popular social media services(Facebook, Twitter, etc.) for multiple purposes(like sharing or tweeting).
+* **Tagging System:** Assigning related words to the foods.(For example, sushi can be tagged as "Japanese" or "Seafood")
+* **Best-voted:** The restaurant that is voted with a higher average rate than the others.
+* **Language of restaurants:** Set of languages which can be spoken by the waiters of the restaurant. 
+
+#Requirements
 1- The application shall allow users to see the infrmation about the contents of foods.
 
   1.1 The applicatioin shall show the total amount of calories a food contains.
