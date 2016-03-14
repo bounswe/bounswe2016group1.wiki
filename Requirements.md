@@ -1,11 +1,13 @@
+***
 1- The application shall allow users to see the infrmation about the contents of foods.
 
- 1.1 The application shall show the total amount of calories a food contains.
+ 1.1 The applicatioin shall show the total amount of calories a food contains.
 
  1.2 The application shall show the protein percentage of a food.
 
  1.3 The application shall show the fat percentage of a food.
 
+***
 2- The application shall have a filtering option according to the specified criteria.
 
   2.1 When vegan option is selected, the filtering system shall eliminate the foods that contain food.
@@ -17,9 +19,9 @@
   2.4 The filtering system eliminate the foods that has higher serving time than a specified value.
 
   2.5 The filtering system shall eliminate the foods of some kind(desert, soup etc.).
-
+***
 3- The application shall allow the users to make restaurant search.
- 
+ ***
 4- The application shall allow users to compare different foods.
  
 5- The application shall enable users to comment about the foods they ate.
@@ -70,9 +72,9 @@
 
 20-the system shall sort the restaurants according to the votes.
 
-21-The syytem shall alow users to use the application in different languages.
+21-The system shall alow users to use the application in different languages.
 
-22-The syStem shall alow users to see the language of restaurants..
+22-The system shall alow users to see the language of restaurants..
 
 23-The system shall show the payment options.
 
