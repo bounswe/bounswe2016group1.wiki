@@ -23,12 +23,12 @@ Participants: Batuhan Tuna, Selim Abenyakar, Mert Çıkla , Taha Küçükkatırc
  
 * Batuhan : Requirements (Adding glossary)
 
-* Selim : Software Development Project
+* Selim : Software Development Plan
  
 * Güneykan : Meeting Notes, Requirements (Syntax)
 
 * Taha :  Requirements (SRS format)
 
-* Mert : Software Development Project
+* Mert : Software Development Plan
 
 * Şahin: Communication Plan
