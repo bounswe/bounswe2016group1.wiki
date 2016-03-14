@@ -17,54 +17,70 @@
 * **Best-voted:** The restaurant that is voted with a higher average rate than the others.
 * **Language of restaurants:** Set of languages which can be spoken by the waiters of the restaurant. 
 
-#Requirements
+#**Requirements**
 
-**Functional Requirements**
-1- The application shall allow users to see the infrmation about the contents of foods.
+#Functional Requirements
+  
+**Food Information**
 
-  1.1 The application shall show the total amount of calories a food contains.
+1. The application shall allow users to see the infrmation about the contents of foods.
 
-  1.2 The application shall show the protein percentage of a food.
+       1.1 The application shall show the total amount of calories a food contains.
 
-  1.3 The application shall show the fat percentage of a food.
+       1.2 The application shall show the protein percentage of a food.
+
+       1.3 The application shall show the fat percentage of a food.
+
 ***
+**Filtering System**
+
 2- The application shall have a filtering option according to the specified criteria.
 
-  2.1 When vegan option is selected, the filtering system shall eliminate the foods that contain meat.
+       2.1 When vegan option is selected, the filtering system shall eliminate the foods that contain meat.
 
-  2.2 The filtering system shall eliminate the foods that contain allergic nutrients.
+       2.2 The filtering system shall eliminate the foods that contain allergic nutrients.
 
-  2.3 The filtering system shall eliminate the foods that has a price higher than a specified value.
+       2.3 The filtering system shall eliminate the foods that has a price higher than a specified value.
 
-  2.4 The filtering system shall eliminate the foods that has higher serving time than a specified value.
+       2.4 The filtering system shall eliminate the foods that has higher serving time than a specified value.
 
-  2.5 The filtering system shall eliminate the foods of some kind(desert, soup etc.).
+       2.5 The filtering system shall eliminate the foods of some kind(desert, soup etc.).
 ***
+**Search System**
+
 3- The application shall allow the users to make restaurant search.
  ***
+**Comparison**
+
 4- The application shall allow users to make comparisons between different foods.
  ***
+**Comment System**
+
 5- The application shall enable users to comment about the foods they ate.
    
-   5.1 The program shall enable users to share a media as comments.
+       5.1 The program shall enable users to share a media as comments.
 
-   5.2 The comment system shall allow restaruant owners to reply the comments.
+       5.2 The comment system shall allow restaruant owners to reply the comments.
 
-   5.3 The comment system shall prevent users who haven't eat from a restarurant from commenting about that restarurant. 
+       5.3 The comment system shall prevent users who haven't eat from a restarurant from commenting about that restarurant. 
 ***
+**Recommendation Feature**
+
 6- The application shall suggest foods according to the eating history of a user.
-***
-7- The application shall suggest foods according to the information in a profile of a user.
-***
-8- The application shall let the users to mark foods as their favorites. 
-***
-9- When a criterion is selected, the system shall sort the foods according to that property.
 
-   9.1 When 'calorie' is selected the sorting sytem shall sort the foods according to the amount of calories they contain in ascending order.
+     6.1- The application shall suggest foods according to the information in a profile of a user.
+***
+7- The application shall let the users to mark foods as their favorites. 
+***
+**Sorting Feature**
 
-   9.2 When 'rate' is selected the sorting system shall sort the foods according to the ratings of the foods in descending order. 
+8- When a criterion is selected, the system shall sort the foods according to that property.
 
-   9.3 When 'price' is selected the sorting system shall sort the foods according to the price of the foods in ascending   order. 
+      9.1 When 'calorie' is selected the sorting sytem shall sort the foods according to the amount of calories they contain in ascending order.
+
+     9.2 When 'rate' is selected the sorting system shall sort the foods according to the ratings of the foods in descending order. 
+
+     9.3 When 'price' is selected the sorting system shall sort the foods according to the price of the foods in ascending   order. 
 ***
 10- The system shall let the users create their own profiles.
 
@@ -74,7 +90,7 @@
 ***
 12-The system shall have a social media integration.
 
-   12.1 The system shall let the users to share the foods they eat on the social media.
+     12.1 The system shall let the users to share the foods they eat on the social media.
 ***
 13- The system shall show the most selected foods of a restaurant.      
 ***
@@ -84,18 +100,17 @@
 ***
 16- The system shall display the prices of the foods to the users.
 ***
-17- The system shall display the average serving time of a food. 
 ***
 18-The system shall show the best-voted restaurants in the neighborhood. 
 ***
-19-the system shall sort the restaurants according to the votes.
+19-The system shall sort the restaurants according to the votes.
 ***
 20-The system shall alow users to see the language of restaurants.
 ***
 21-The system shall show the payment options.
 
 
-**Non-Functional Requirements**
+#Non-Functional Requirements
 
 1-The system shall allow users to use the application in different languages.
 ***
