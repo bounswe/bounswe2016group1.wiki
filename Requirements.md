@@ -20,8 +20,8 @@
 #**Requirements**
 
 #Functional Requirements
-  
-**Food Information**
+***  
+**Food and Restaurant Information**
 
 1. The application shall allow users to see the infrmation about the contents of foods.
 
@@ -31,6 +31,17 @@
 
        1.3 The application shall show the fat percentage of a food.
 
+       1.4 The application shall show the average serving time of a food. 
+ 
+       1.5 The system shall allow users to see the language of restaurants.
+
+       1.6 The system shall display the prices of the foods to the users.
+
+       1.7 The system shall show the most selected foods of a restaurant.  
+
+       1.8 The system shall show the payment options of a restaurant.
+
+       1.9 The system shall show the best-voted restaurants in the neighborhood. 
 ***
 **Filtering System**
 
@@ -48,7 +59,9 @@
 ***
 **Search System**
 
-3- The application shall allow the users to make restaurant search.
+       3.1  The application shall allow the users to make restaurant search by a keyword.
+   
+       3.2 The application shall allow the users to make food search by a keyword.
  ***
 **Comparison**
 
@@ -70,45 +83,38 @@
 
      6.1- The application shall suggest foods according to the information in a profile of a user.
 ***
-7- The application shall let the users to mark foods as their favorites. 
-***
 **Sorting Feature**
 
-8- When a criterion is selected, the system shall sort the foods according to that property.
+7- When a criterion is selected, the system shall sort the foods according to that property.
 
-      9.1 When 'calorie' is selected the sorting sytem shall sort the foods according to the amount of calories they contain in ascending order.
+       7.1 When 'calorie' is selected the sorting sytem shall sort the foods according to the amount of calories they contain in ascending order.
 
-     9.2 When 'rate' is selected the sorting system shall sort the foods according to the ratings of the foods in descending order. 
+       7.2 When 'rate' is selected the sorting system shall sort the foods according to the ratings of the foods in descending order. 
 
-     9.3 When 'price' is selected the sorting system shall sort the foods according to the price of the foods in ascending   order. 
+       7.3 When 'price' is selected the sorting system shall sort the foods according to the price of the foods in ascending   order.
+  
+       7.4 The system shall sort the restaurants according to the votes.
+ 
 ***
-10- The system shall let the users create their own profiles.
+**Social Features**
 
- 10.1 The application shall allow users to see their consumption history from their profiles.
-***
-11- The system shall let the users to rate the foods they ate.
-***
-12-The system shall have a social media integration.
+8- The system shall let the users create their own profiles.
 
-     12.1 The system shall let the users to share the foods they eat on the social media.
-***
-13- The system shall show the most selected foods of a restaurant.      
-***
-14- The system shall enable users to mark a food as 'I ate that'. 
-***
-15- The system shall let the restaurants to create their own profiles.
-***
-16- The system shall display the prices of the foods to the users.
-***
-***
-18-The system shall show the best-voted restaurants in the neighborhood. 
-***
-19-The system shall sort the restaurants according to the votes.
-***
-20-The system shall alow users to see the language of restaurants.
-***
-21-The system shall show the payment options.
+       8.1 The application shall allow users to see their consumption history from their profiles.
 
+9- The system shall let the users to rate the foods they ate.
+
+10-The system shall have a social media integration.
+
+     10.1 The system shall let the users to share the foods they eat on the social media.
+
+11- The system shall enable users to mark a food as 'I ate that'. 
+
+12- The application shall let the users to mark foods as their favorites. 
+
+13- The system shall let the restaurants to create their own profiles.
+
+***
 
 #Non-Functional Requirements
 
