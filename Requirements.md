@@ -23,7 +23,7 @@
 3- The application shall allow the users to make restaurant search.
  ***
 4- The application shall allow users to compare different foods.
- 
+ ***
 5- The application shall enable users to comment about the foods they ate.
    
    5.1 The program shall enable users to share a media as comments.
@@ -31,53 +31,54 @@
    5.2 The comment system shall allow restaruan owners to reply the comments.
 
    5.3 The comment system shall prevent users who haven't eat from a restarurant from commenting about that restarurant 
-
-7- The application shall suggest foods according to the eating history of a user.
-
-8- The application shall suggest foods according to the information in a profile of a user.
-
-9- The application shall let the users to mark foods as their favorites. 
-
-10- When a property is selected, the system shall sort the foods according to that property.
+***
+6- The application shall suggest foods according to the eating history of a user.
+***
+7- The application shall suggest foods according to the information in a profile of a user.
+***
+8- The application shall let the users to mark foods as their favorites. 
+***
+9- When a criterion is selected, the system shall sort the foods according to that property.
 
    9.1 When 'calorie' is selected the sorting sytem shall sort the foods according to the amount of calories they contain in ascending order.
 
    9.2 When 'rate' is selected the sorting system shall sort the foods according to the ratings of the foods in descending order. 
 
    9.3 When 'price' is selected the sorting system shall sort the foods according to the price of the foods in ascending   order. 
-
+***
 10- The system shall let the users create their own profiles.
 
  10.1 The application shall allow users to see their consumption history from their profiles.
-
+***
 11- The system shall let the users to rate the foods they ate.
-
+***
 12-The system shall have a social media integration.
 
    12.1 The system shall let the users to share the foods they eat on the social media.
-
+***
 13- The application shall have a taggging system.
-
+***
 14- The system shall show the most selected foods of a restaurant.      
-
+***
 15- The system shall enable users to mark a food as 'I ate that'. 
-
+***
 16- The system shall let the restaurants to create their own profiles.
-
+***
 17- The system shall display the prices of the foods to the users.
-
+***
 18- The system shall display the average serving time of a food. 
-
+***
 19-The system shall show the best-voted restaurants in the neighborhood. 
-
+***
 20-the system shall sort the restaurants according to the votes.
-
+***
 21-The system shall alow users to use the application in different languages.
-
+***
 22-The system shall alow users to see the language of restaurants..
-
+***
 23-The system shall show the payment options.
-
+***
 24-The sytem shall work in android environment.
-
+***
 25-The sytem shall work in web environment.
+***
