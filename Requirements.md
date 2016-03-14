@@ -18,9 +18,11 @@
 * **Language of restaurants:** Set of languages which can be spoken by the waiters of the restaurant. 
 
 #Requirements
+
+**Functional Requirements**
 1- The application shall allow users to see the infrmation about the contents of foods.
 
-  1.1 The applicatioin shall show the total amount of calories a food contains.
+  1.1 The application shall show the total amount of calories a food contains.
 
   1.2 The application shall show the protein percentage of a food.
 
@@ -28,27 +30,27 @@
 ***
 2- The application shall have a filtering option according to the specified criteria.
 
-  2.1 When vegan option is selected, the filtering system shall eliminate the foods that contain food.
+  2.1 When vegan option is selected, the filtering system shall eliminate the foods that contain meat.
 
-  2.2 The filtering system eliminate the foods that contain allergic nutrients.
+  2.2 The filtering system shall eliminate the foods that contain allergic nutrients.
 
-  2.3 The filtering system eliminate the foods that has a price over a specified value.
+  2.3 The filtering system shall eliminate the foods that has a price higher than a specified value.
 
-  2.4 The filtering system eliminate the foods that has higher serving time than a specified value.
+  2.4 The filtering system shall eliminate the foods that has higher serving time than a specified value.
 
   2.5 The filtering system shall eliminate the foods of some kind(desert, soup etc.).
 ***
 3- The application shall allow the users to make restaurant search.
  ***
-4- The application shall allow users to compare different foods.
+4- The application shall allow users to make comparisons between different foods.
  ***
 5- The application shall enable users to comment about the foods they ate.
    
    5.1 The program shall enable users to share a media as comments.
 
-   5.2 The comment system shall allow restaruan owners to reply the comments.
+   5.2 The comment system shall allow restaruant owners to reply the comments.
 
-   5.3 The comment system shall prevent users who haven't eat from a restarurant from commenting about that restarurant 
+   5.3 The comment system shall prevent users who haven't eat from a restarurant from commenting about that restarurant. 
 ***
 6- The application shall suggest foods according to the eating history of a user.
 ***
@@ -74,29 +76,33 @@
 
    12.1 The system shall let the users to share the foods they eat on the social media.
 ***
-13- The application shall have a taggging system.
+13- The system shall show the most selected foods of a restaurant.      
 ***
-14- The system shall show the most selected foods of a restaurant.      
+14- The system shall enable users to mark a food as 'I ate that'. 
 ***
-15- The system shall enable users to mark a food as 'I ate that'. 
+15- The system shall let the restaurants to create their own profiles.
 ***
-16- The system shall let the restaurants to create their own profiles.
+16- The system shall display the prices of the foods to the users.
 ***
-17- The system shall display the prices of the foods to the users.
+17- The system shall display the average serving time of a food. 
 ***
-18- The system shall display the average serving time of a food. 
+18-The system shall show the best-voted restaurants in the neighborhood. 
 ***
-19-The system shall show the best-voted restaurants in the neighborhood. 
+19-the system shall sort the restaurants according to the votes.
 ***
-20-the system shall sort the restaurants according to the votes.
+20-The system shall alow users to see the language of restaurants.
 ***
-21-The system shall alow users to use the application in different languages.
+21-The system shall show the payment options.
+
+
+**Non-Functional Requirements**
+
+1-The system shall allow users to use the application in different languages.
 ***
-22-The system shall alow users to see the language of restaurants..
+2-The system shall have an android version.
 ***
-23-The system shall show the payment options.
+3-The system shall have a web version.
 ***
-24-The sytem shall work in android environment.
+4-There will be a graphical user interface to the system.
 ***
-25-The sytem shall work in web environment.
-***
+5- The application shall have a tagging system.
