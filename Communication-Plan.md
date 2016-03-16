@@ -13,7 +13,7 @@
     <td>Meeting</td>
     <td>Coffe Land(somewhere around the campus)</td>
     <td>Once a week(on wednesday at 19.30 or on monday at 17.30)</td>
-    <td>Güneykan, Batuhan, Selim</td>
+    <td>Güneykan Özgül, Batuhan Tuna, Selim Abenyakar</td>
   </tr>
   <tr>
     <td>All members of the group</td>
@@ -21,7 +21,7 @@
     <td>Whatsapp</td>
     <td>---</td>
     <td>After assignment is published</td>
-    <td>Şahin Batmaz,Mert</td>
+    <td>Şahin Batmaz,Mert Çıkla</td>
   </tr>
   <tr>
     <td>All members of the group</td>
@@ -29,6 +29,6 @@
     <td>Skype</td>
     <td>---</td>
     <td>As needed</td>
-    <td>Kaan Bulut Tekelioğlu, Taha</td>
+    <td>Kaan Bulut Tekelioğlu, Taha Küçükkatırcı</td>
   </tr>
 </table>
