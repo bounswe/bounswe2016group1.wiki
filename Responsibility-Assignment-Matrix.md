@@ -1,0 +1,1 @@
+[Here](https://docs.google.com/spreadsheets/d/1WXdOBLH4igc_SkoOvvrvBkglW50SIohsM-3ECUlMlL4/edit?usp=sharing), you will see the Responsibility Assignment Matrix which will be used throughout the project. As the project evolves, it will be updated with new tasks and assignments.
