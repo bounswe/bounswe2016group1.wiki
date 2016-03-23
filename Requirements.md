@@ -119,11 +119,11 @@
 
 #Non-Functional Requirements
 
-* The system shall allow users to use the application in different languages.
-* The system shall have an android version.
-* The system shall have a web version.
-* There will be a graphical user interface to the system.
-* The application shall have a tagging system.
-* GUI of the program can be customized.
-* Users can see the other users' profile pages.
-* Design of the android version of the program should be the same as web version.
+1 The system shall allow users to use the application in different languages.
+2 The system shall have an android version.
+3 The system shall have a web version.
+4 There will be a graphical user interface to the system.
+5 The application shall have a tagging system.
+6 GUI of the program can be customized.
+7 Users can see the other users' profile pages.
+8 Design of the android version of the program should be the same as web version.
