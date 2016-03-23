@@ -25,39 +25,39 @@
 ***
 **Food and Restaurant Information**
 
-       1.1 The users shall be able to see the information about the contents of foods.
+       1.1 The regular users shall be able to see the information about the contents of foods.
 
-           1.1.1 The application shall show the total amount of calories a food contains.
+           1.1.1 The regular users shall be able to see the total amount of calories a food contains.
 
-           1.1.2 The application shall show the protein percentage of a food.
+           1.1.2 The regular users shall be able to see the protein percentage of a food.
 
-           1.1.3 The application shall show the fat percentage of a food.
+           1.1.3 The regular users shall be able to see the fat percentage of a food.
 
-       1.2 The application shall show the average serving time of a food. 
+       1.2 The regular users shall be able to see the average serving time of a food. 
  
-       1.3 The system shall allow users to see the language of restaurants.
+       1.3 The regular users shall be able to see the language of restaurants.
 
-       1.4 The system shall display the prices of the foods to the users.
+       1.4 The regular users shall be able to see the prices of the foods.
 
-       1.5 The system shall show the most selected foods of a restaurant.  
+       1.5 The regular users shall be able to see the most selected foods of a restaurant.  
 
-       1.6 The system shall show the payment options of a restaurant.
+       1.6 The regular users shall be able to see the payment options of a restaurant.
 
-       1.7 The system shall show the best-voted restaurants in the neighborhood. 
+       1.7 All users shall be able to see the best-voted restaurants in the neighborhood. 
 ***
 **Filtering System**
 
-       2.1 The application shall have a filtering option according to the specified criteria.
+       2.1 The regular users shall be able to filter the searched content according to their preferences.
 
-       2.2 When vegan option is selected, the filtering system shall eliminate the foods that contain meat.
+           2.1.1 When vegan option is selected, the filtering system shall eliminate the foods that contain meat.
 
-       2.3 The filtering system shall eliminate the foods that contain allergic nutrients.
+           2.1.2 The filtering system shall eliminate the foods that contain nutrients the user is allergic to.
 
-       2.4 The filtering system shall eliminate the foods that has a price higher than a specified value.
+           2.1.3 The filtering system shall eliminate the foods that has a price higher than a specified value.
 
-       2.5 The filtering system shall eliminate the foods that has higher serving time than a specified value.
+           2.1.4 The filtering system shall eliminate the foods that has higher serving time than a specified value.
 
-       2.6 The filtering system shall eliminate the foods of some kind(desert, soup etc.).
+           2.1.5 The filtering system shall eliminate the foods of some kind(desert, soup etc.).
 ***
 **Search System**
 
