@@ -37,13 +37,9 @@
  
        1.3 The regular users shall be able to see the language of restaurants.
 
-       1.4 The regular users shall be able to see the prices of the foods.
+       1.4 The regular users shall be able to see the most selected foods of a restaurant.  
 
-       1.5 The regular users shall be able to see the most selected foods of a restaurant.  
-
-       1.6 The regular users shall be able to see the payment options of a restaurant.
-
-       1.7 All users shall be able to see the best-voted restaurants in the neighborhood. 
+       1.5 All users shall be able to see the best-voted restaurants in the neighborhood. 
 ***
 **Filtering System**
 
