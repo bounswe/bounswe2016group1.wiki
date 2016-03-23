@@ -61,23 +61,23 @@
 ***
 **Search System**
 
-       3.1  The application shall allow the users to make restaurant search by a keyword.
+       3.1 The regular users shall be able to make restaurant search by a keyword.
    
-       3.2 The application shall allow the users to make food search by a keyword.
+       3.2 The regular users shall be able to make food search by a keyword.
  ***
 **Comparison**
 
-       4.1 The application shall allow users to make comparisons between different foods.
+       4.1 The regular users shall be able to make comparisons between different foods.
  ***
 **Comment System**
 
-       5.1 The application shall enable users to comment about the foods they ate.
+       5.1 The regular users shall be able to comment about the foods they ate.
    
-       5.2 The program shall enable users to share a media as comments.
+       5.2 The regular users shall be able to share a media as comments.
 
-       5.3 The comment system shall allow restaruant owners to reply the comments.
+       5.3 The restaruant owners shall be able to reply to the comments.
 
-       5.4 The comment system shall prevent users who haven't eat from a restarurant from commenting about that restarurant. 
+       5.4 The comment system shall prevent regular users who haven't eat from a restarurant from commenting about that restarurant. 
 ***
 **Recommendation Feature**
 
@@ -89,42 +89,40 @@
 
        7.1 When a criterion is selected, the system shall sort the foods according to that property.
 
-       7.2 When 'calorie' is selected the sorting sytem shall sort the foods according to the amount of calories they contain in ascending order.
+           7.1.1 When 'calorie' is selected the sorting sytem shall sort the foods according to the amount of calories they contain in ascending order.
 
-       7.3 When 'rate' is selected the sorting system shall sort the foods according to the ratings of the foods in descending order. 
+           7.1.2 When 'rate' is selected the sorting system shall sort the foods according to the ratings of the foods in descending order. 
 
-       7.4 When 'price' is selected the sorting system shall sort the foods according to the price of the foods in ascending   order.
+           7.1.3 When 'price' is selected the sorting system shall sort the foods according to the price of the foods in ascending order.
   
-       7.5 The system shall sort the restaurants according to the votes.
+       7.2 When 'vote' is selected, the sorting system shall sort the restaurants according to the votes in descending order.
  
 ***
 **Social Features**
 
-       8.1 The system shall have a social media integration.
+       8.1 The regular users shall be able to create their own profiles.
 
-       8.2 The system shall let the users create their own profiles.
+       8.2 The regular users shall be able to see their consumption history from their profiles.
 
-       8.3 The application shall allow users to see their consumption history from their profiles.
+       8.3 The regular users shall be able to rate the foods they ate.
 
-       8.4 The system shall let the users to rate the foods they ate.
+       8.4 The regular users shall be able to share the foods they eat on the social media.
 
-       8.5 The system shall let the users to share the foods they eat on the social media.
+       8.5 The regular users shall be able to to mark a food as 'I ate that'. 
 
-       8.6 The system shall enable users to mark a food as 'I ate that'. 
+       8.6 The regular users shall be able to mark foods as their favorites. 
 
-       8.7 The application shall let the users to mark foods as their favorites. 
-
-       8.8 The system shall let the restaurants to create their own profiles.
+       8.7 The restaurant owners shall be able to create profiles for their restaurants.
 
 ***
 
 #Non-Functional Requirements
 
-1. The system shall allow users to use the application in different languages.
+1. All users shall be able to to use the application in different languages.
 2. The system shall have an android version.
 3. The system shall have a web version.
 4. There will be a graphical user interface to the system.
 5. The application shall have a tagging system.
 6. GUI of the program can be customized.
-7. Users can see the other users' profile pages.
+7. All users can see the other regular users' profile pages.
 8. Design of the android version of the program should be the same as web version.
