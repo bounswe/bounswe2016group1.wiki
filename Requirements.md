@@ -27,19 +27,19 @@
 ***
 **Food and Restaurant Information**
 
-       1.1 The regular users shall be able to see the information about the contents of foods.
+       1.1 All regular users shall be able to see the information about the contents of foods.
 
-           1.1.1 The regular users shall be able to see the total amount of calories a food contains.
+           1.1.1 All regular users shall be able to see the total amount of calories a food contains.
 
-           1.1.2 The regular users shall be able to see the protein percentage of a food.
+           1.1.2 All regular users shall be able to see the protein percentage of a food.
 
-           1.1.3 The regular users shall be able to see the fat percentage of a food.
+           1.1.3 All regular users shall be able to see the fat percentage of a food.
 
-       1.2 The regular users shall be able to see the average serving time of a food. 
+       1.2 All regular users shall be able to see the average serving time of a food. 
  
-       1.3 The regular users shall be able to see the language of restaurants.
+       1.3 All regular users shall be able to see the language of restaurants.
 
-       1.4 The regular users shall be able to see the most selected foods of a restaurant.  
+       1.4 All regular users shall be able to see the most selected foods of a restaurant.  
 
        1.5 All users shall be able to see the best-voted restaurants in the neighborhood. 
 ***
@@ -49,7 +49,7 @@
 
            2.1.1 When vegan option is selected, the filtering system shall eliminate the foods that contain meat.
 
-           2.1.2 The filtering system shall eliminate the foods that contain nutrients the user is allergic to.
+           2.1.2 The filtering system shall eliminate the foods that contain nutrients the registered regular user is allergic to, according to the information provided in their profile.
 
            2.1.3 The filtering system shall eliminate the foods that has a price higher than a specified value.
 
@@ -59,29 +59,29 @@
 ***
 **Search System**
 
-       3.1 The regular users shall be able to make restaurant search by a keyword.
+       3.1 All regular users shall be able to make restaurant search by a keyword.
    
-       3.2 The regular users shall be able to make food search by a keyword.
+       3.2 All regular users shall be able to make food search by a keyword.
  ***
 **Comparison**
 
-       4.1 The regular users shall be able to make comparisons between different foods.
+       4.1 All regular users shall be able to make comparisons between different foods.
  ***
 **Comment System**
 
-       5.1 The regular users shall be able to comment about the foods they ate.
+       5.1 Only registered regular users shall be able to comment about the foods they ate.
    
-       5.2 The regular users shall be able to share a media as comments.
+       5.2 Only registered regular users shall be able to share a media as comments.
 
        5.3 The restaruant owners shall be able to reply to the comments.
 
-       5.4 The comment system shall prevent regular users who haven't eat from a restarurant from commenting about that restarurant. 
+       5.4 The comment system shall prevent registered regular users who haven't eat from a restarurant and the unregistered users from commenting about that restarurant. 
 ***
 **Recommendation Feature**
 
-       6.1 The application shall suggest foods according to the eating history of a user.
+       6.1 The application shall suggest foods according to the eating history of a registered regular user.
 
-       6.2 The application shall suggest foods according to the information in a profile of a user.
+       6.2 The application shall suggest foods according to the information in a profile of a registered regular user.
 ***
 **Sorting Feature**
 
@@ -98,17 +98,17 @@
 ***
 **Social Features**
 
-       8.1 The regular users shall be able to create their own profiles.
+       8.1 Unregistered regular users shall be able to create their own profiles.
 
-       8.2 The regular users shall be able to see their consumption history from their profiles.
+       8.2 Registered regular users shall be able to see their consumption history from their profiles.
 
-       8.3 The regular users shall be able to rate the foods they ate.
+       8.3 Registered regular users shall be able to rate the foods they ate.
 
-       8.4 The regular users shall be able to share the foods they eat on the social media.
+       8.4 Registered regular users shall be able to share the foods they eat on the social media.
 
-       8.5 The regular users shall be able to to mark a food as 'I ate that'. 
+       8.5 Registered regular users shall be able to to mark a food as 'I ate that'. 
 
-       8.6 The regular users shall be able to mark foods as their favorites. 
+       8.6 Registered regular users shall be able to mark foods as their favorites. 
 
        8.7 The restaurant owners shall be able to create profiles for their restaurants.
 
@@ -122,5 +122,5 @@
 4. There will be a graphical user interface to the system.
 5. The application shall have a tagging system.
 6. GUI of the program can be customized.
-7. All users can see the other regular users' profile pages.
+7. All users can see the registered regular users' profile pages.
 8. Design of the android version of the program should be the same as web version.
