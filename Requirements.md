@@ -1,7 +1,8 @@
 # Glossary  
 * **Application:** The system will be developed later by the team.
-* **Regular Users:** The people who will use the system to search and share the food they eat. 
-* **Restaurant Owners:** The people who will use the system to promote their restaurants to regular users.
+* **Users:** The people who will use the system.
+    * **Regular Users:** The people who will use the system to search and share the food they eat. 
+    * **Restaurant Owners:** The people who will use the system to promote their restaurants to regular users.
 * **Percentage:** Hundred times of the value of amount of the specified matter divided to other matters in the food.
 * **Filtering:** The system which only shows the restaurants or foods which are related the specified word or property.
 * **Vegan Option:** The option that prevents showing the foods which contains matters of animal origin.
@@ -24,25 +25,25 @@
 ***
 **Food and Restaurant Information**
 
-       1.1 The application shall allow users to see the infrmation about the contents of foods.
+       1.1 The users shall be able to see the information about the contents of foods.
 
-       1.2 The application shall show the total amount of calories a food contains.
+           1.1.1 The application shall show the total amount of calories a food contains.
 
-       1.3 The application shall show the protein percentage of a food.
+           1.1.2 The application shall show the protein percentage of a food.
 
-       1.4 The application shall show the fat percentage of a food.
+           1.1.3 The application shall show the fat percentage of a food.
 
-       1.5 The application shall show the average serving time of a food. 
+       1.2 The application shall show the average serving time of a food. 
  
-       1.6 The system shall allow users to see the language of restaurants.
+       1.3 The system shall allow users to see the language of restaurants.
 
-       1.7 The system shall display the prices of the foods to the users.
+       1.4 The system shall display the prices of the foods to the users.
 
-       1.8 The system shall show the most selected foods of a restaurant.  
+       1.5 The system shall show the most selected foods of a restaurant.  
 
-       1.9 The system shall show the payment options of a restaurant.
+       1.6 The system shall show the payment options of a restaurant.
 
-       1.10 The system shall show the best-voted restaurants in the neighborhood. 
+       1.7 The system shall show the best-voted restaurants in the neighborhood. 
 ***
 **Filtering System**
 
