@@ -2,6 +2,8 @@
 * **Application:** The system will be developed later by the team.
 * **Users:** The people who will use the system.
     * **Regular Users:** The people who will use the system to search and share the food they eat. 
+        * **Registered Regular Users:** Regular users who have created and logged in to their accounts.
+        * **Unregistered Regular Users:** Regular users who are using the system without creating or logging in to their accounts.
     * **Restaurant Owners:** The people who will use the system to promote their restaurants to regular users.
 * **Percentage:** Hundred times of the value of amount of the specified matter divided to other matters in the food.
 * **Filtering:** The system which only shows the restaurants or foods which are related the specified word or property.
