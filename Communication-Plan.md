@@ -20,7 +20,7 @@
     <td>Deciding on meeting time talking about the context of the meeting.</td>
     <td>Whatsapp</td>
     <td>---</td>
-    <td>After assignment is published</td>
+    <td>After assignment is announced</td>
     <td>Şahin Batmaz,Mert Çıkla</td>
   </tr>
   <tr>
