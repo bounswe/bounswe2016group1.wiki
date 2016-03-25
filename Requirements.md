@@ -111,6 +111,9 @@
        8.6 Registered regular users shall be able to mark foods as their favorites. 
 
        8.7 The restaurant owners shall be able to create profiles for their restaurants.
+   
+       8.8 All users can see the registered regular users' profile pages.
+
 
 ***
 
@@ -122,5 +125,4 @@
 4. There will be a graphical user interface to the system.
 5. The application shall have a tagging system.
 6. GUI of the program can be customized.
-7. All users can see the registered regular users' profile pages.
-8. Design of the android version of the program should be the same as web version.
+7. Design of the android version of the program should be the same as web version.
