@@ -63,9 +63,9 @@
    
        3.2 All regular users shall be able to make food search by a keyword.
  ***
-**Comparison**
+**Semantic search**
 
-       4.1 All regular users shall be able to make comparisons between different foods.
+       
  ***
 **Comment System**
 
