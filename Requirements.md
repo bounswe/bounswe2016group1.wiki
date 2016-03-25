@@ -81,7 +81,7 @@
 
        6.1 The application shall suggest foods according to the eating history of a registered regular user.
 
-       6.2 The application shall suggest foods according to the information in a profile of a registered regular user.
+       6.2 The application shall suggest foods according to the information(the foods user likes and dislikes) in a profile of a registered regular user.
 ***
 **Sorting Feature**
 
