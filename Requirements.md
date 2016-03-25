@@ -114,6 +114,7 @@
    
        8.8 All users can see the registered regular users' profile pages.
 
+       8.9 Registered user shall be customize the GUI by changing the background color of the GUI.
 
 ***
 
@@ -123,6 +124,4 @@
 2. The system shall have an android version.
 3. The system shall have a web version.
 4. There will be a graphical user interface to the system.
-5. The application shall have a tagging system.
-6. GUI of the program can be customized.
-7. Design of the android version of the program should be the same as web version.
+6. Design of the android version of the program should be the same as web version.
