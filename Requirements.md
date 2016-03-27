@@ -122,7 +122,17 @@
        8.9 Registered user shall be customize the GUI by changing the background color of the GUI.
 
 ***
+**Data Analysis**
 
+       9.1  The system shall analyze the user actions considering consumption and search history of the users.
+    .
+       9.2  Food servers shall be able to see the result of the analysis.
+     
+       9.3 Food servers shall be able to see how many user consumed each food in a day.
+
+       9.4 Food servers shall be able to see how many times a food is searched in a day.
+  
+ ***
 #Non-Functional Requirements
 
 1. All users shall be able to to use the application in different languages.
