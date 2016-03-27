@@ -26,7 +26,7 @@
 #Functional Requirements
 ***
 **Food and Restaurant Information**
-
+       
        1.1 All regular users shall be able to see the information about the contents of foods.
 
            1.1.1 All regular users shall be able to see the total amount of calories a food contains.
@@ -133,6 +133,25 @@
        9.4 Food servers shall be able to see how many times a food is searched in a day.
   
  ***
+**Registration and Account Management**
+
+      10.1 The registration system shall ask the name and surname of the user during registration.
+      
+      10.2 The registration system shall ask the password(twice) of the user during registration.
+
+      10.3 The registration system shall ask the e-mail address of the user during registration.
+         
+      10.4 The registration system shall ask the user type (food server or consumer) during registration.
+ 
+      10.5 Food servers shall be asked ingredients while adding a food to the system.
+
+      10.6 Food servers shall be asked price of the food while adding a food to the system.
+
+      10.7 Food servers shall be asked total calorie of the food while adding a food to the system.
+ 
+      10.8 Food servers shall be asked protein and fat percentage of the food while adding a food to the system.
+
+***
 #Non-Functional Requirements
 
 1. All users shall be able to to use the application in different languages.
