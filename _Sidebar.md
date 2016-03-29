@@ -33,3 +33,4 @@
 * [Responsibility Assignment Matrix](Responsibility Assignment Matrix)
 * [Communication Plan](Communication Plan)
 * [Use Case Diagram](Use Case Diagram)
+* [Sequence Diagrams](Sequence Diagrams)
