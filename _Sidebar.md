@@ -32,3 +32,4 @@
 * [Project Scope](Project Scope)
 * [Responsibility Assignment Matrix](Responsibility Assignment Matrix)
 * [Communication Plan](Communication Plan)
+* [Use Case Diagram](Use Case Diagram)
