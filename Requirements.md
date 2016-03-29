@@ -69,7 +69,10 @@
 
  ***
 **Semantic search**
-
+ 
+       4.1 All regular users shall get autocomplete suggestions related to their intent when searching.
+     
+       4.2 All regular users shall get autocomplete suggestions related to the contextual meaning of keywords they provide when searching.
        
  ***
 **Comment System**
