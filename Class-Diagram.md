@@ -1,1 +1,1 @@
-![Class Diagram](images/diag.png)
+![Class Diagram](https://github.com/bounswe/bounswe2016group1/blob/master/images/diag.png)
