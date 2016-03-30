@@ -28,7 +28,7 @@
 * [User Stories](User Stories)
 * [Domain Analysis](Domain Analysis)
 * [Requirements](Requirements)
-* [Project Plan](https://www.dropbox.com/s/1zl7uqssut0d8u9/plan.pdf?dl=0)
+* [Project Plan](https://www.dropbox.com/s/lj1j3tx8gsaompv/gantt.xlsx?dl=0)
 * [Project Scope](Project Scope)
 * [Responsibility Assignment Matrix](Responsibility Assignment Matrix)
 * [Communication Plan](Communication Plan)
