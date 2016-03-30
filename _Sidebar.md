@@ -35,3 +35,4 @@
 * [Use Case Diagram](Use Case Diagram)
 * [Sequence Diagrams](Sequence Diagrams)
 * [Class Diagram](Class Diagram)
+* [Activity Diagram](Activity Diagram)
