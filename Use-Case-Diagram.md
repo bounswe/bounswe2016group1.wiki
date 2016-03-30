@@ -42,9 +42,7 @@ All users are able to perform search but only registered user can be able make s
 
 **Actors:** Food servers.
 
-**Description:** Add Food is an action that allows food servers to add a new food to their restaurant profiles. The food 
-
-servers will have to specify ingredients and the price for the food that is going to be added.
+**Description:** Add Food is an action that allows food servers to add a new food to their restaurant profiles. The food servers will have to specify ingredients and the price for the food that is going to be added.
 
 
 
