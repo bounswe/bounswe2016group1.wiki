@@ -14,4 +14,10 @@
 * We will have user recomendations for servers in our project.
 * We will have the information for the how many times a food is ordered and what score a food has.
 * Customers will be able to mark recipes for indicating that they ate that recipe.
+* Our project will show user analyses to restaurant owner.
+* Our project will show recommandations to users.
+* We will handle localization later.
+* We will do a basic annotation.
+* Our project will do semantic tagging search. Restaurant owners will add tags when they are creating recipes.
+* In searching there might be some ambiguities. Just for an example, if one searches for java there are two different concepts for that like java programming and java coffee. We might push user to choose java programming or java coffee when user write java to search area. Furthermore, when one searched for coffee, our program should also output java coffee in the results.
 
