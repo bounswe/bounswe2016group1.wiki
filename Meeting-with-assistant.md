@@ -9,7 +9,7 @@
 * In use case diagrams, there will be most important 2-3 use cases.(Look at lecture slayts for examples)
 * In diagrams, there will be extends and includes expressions for indicating prerequests and the opposite.
 * In our project, ingredients are so important and we will have an database for that. We will have nutritions information. Restaurant owners will add these information to database. We will calculate calories of food by ingredients and their nutritions.
-* We will have filters in searching such as pig meat filter or meat filter e.g. .
+* We will have filters in searching such as pork meat filter or just meat filter e.g. .
 * We will have recipes and we will know that there is such wanted recipe in our database or not.
 * We will have user recomendations for servers in our project.
 * We will have the information for the how many times a food is ordered and what score a food has.
