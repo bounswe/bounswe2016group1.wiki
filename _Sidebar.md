@@ -20,6 +20,7 @@
 * [Meeting 1](Week-1-Meeting-Minutes)
 * [Meeting 2](Week-2-Meeting-Minutes)
 * [Meeting 3](Meeting 3)
+* [Meeting with assistant](Meeting with assistant)
 
 ### Project 
 * [Project Description](Project Description)
