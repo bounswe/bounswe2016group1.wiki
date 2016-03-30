@@ -33,3 +33,39 @@ All users are able to perform search but only registered user can be able make s
 * If a restaurant is preferred by more people, that restaurant will be shown in higher order.
 
 * System will add the searched keywords to search history to offer the user the most recently searched keywords.
+
+<br><br>
+
+**USE CASE #2**
+
+**Name:** Add Food
+
+**Actors:** Food servers.
+
+**Description:** Add Food is an action that allows food servers to add a new food to their restaurant profiles. The food 
+
+servers will have to specify ingredients and the price for the food that is going to be added.
+
+
+
+**Goal :** Adding the desired food to the restaurant profile of the food server.
+
+**Preconditions:**
+
+All food servers who created their restaurant profiles are able to use add food option
+
+**Details:**
+
+* Add food option will be available for food servers who created restaurant profiles.
+
+* Food server will choose the add food option on his restaurant profile to put a certain kind of food to the menu.
+
+* The system will ask for ingredients of the food to be entered.
+
+* The existence of the ingredients food server entered will be checked in the ingredients database.
+
+* If the ingredient food server entered is not in the ingredient database the system will inform the food server about the inexistence of that ingredient.
+
+* Total calories, protein and fat percentage will be calculated using the ingredient database and will be provided to food server.
+
+* The system will prompt food server to enter a price for the added food .
