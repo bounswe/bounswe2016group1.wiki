@@ -1,7 +1,7 @@
 # Welcome to the bounswe2016group1 wiki!
 
 ## Who are we?
-We are a group of 8 students from Bogazici University, studying Computer Engineering.
+We are a group of 7 students from Bogazici University, studying Computer Engineering.
 
 **Group Members**
 * [Batuhan Tuna](Batuhan-TUNA)
@@ -9,7 +9,6 @@ We are a group of 8 students from Bogazici University, studying Computer Enginee
 * [Kaan Bulut Tekelioğlu](Kaan-Bulut-TEKELİOĞLU)
 * [Mert Çıkla](Mert-ÇIKLA)
 * [Selim Abenyakar](Selim-ABENYAKAR)
-* [Ufuk Altunbulak](Ufuk-ALTUNBULAK)
 * [Şahin Batmaz](Şahin-BATMAZ)
 * [Taha Küçükkatırcı](Taha-Küçükkatırcı)
 
