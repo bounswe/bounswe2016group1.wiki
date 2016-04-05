@@ -38,3 +38,4 @@
 * [Class Diagram](Class Diagram)
 * [Activity Diagram](Activity Diagram)
 * [Android Mockup] (Android Mockup)
+* [Web Mockup] (Web Mockup)
