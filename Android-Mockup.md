@@ -1,1 +1,1 @@
-![Recommendation Feature]( bounswe2016group1/images/recommendation.png )
+![](https://github.com/bounswe/bounswe2016group1/blob/master/images/recommendation.png)
