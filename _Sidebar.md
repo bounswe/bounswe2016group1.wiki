@@ -22,10 +22,10 @@
 * [A simple tool for Mockups](http://pencil.evolus.vn/) 
 
 ### Meeting Minutes
-* [Meeting 1](Week-1-Meeting-Minutes)
-* [Meeting 2](Week-2-Meeting-Minutes)
-* [Meeting 3](Meeting 3)
-* [Meeting with assistant](Meeting with assistant)
+* [Team Meeting #1](Week-1-Meeting-Minutes)
+* [Team Meeting #2](Week-2-Meeting-Minutes)
+* [Team Meeting #3](Meeting 3)
+* [Customer Meeting #1](Customer Meeting #1)
 
 ###Project
 * Overview   
