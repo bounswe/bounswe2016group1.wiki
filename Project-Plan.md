@@ -1,0 +1,1 @@
+You can find our project plan [here](https://github.com/bounswe/bounswe2016group1/blob/master/pdf/project%20plan.pdf).
