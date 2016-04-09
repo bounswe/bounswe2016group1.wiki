@@ -18,7 +18,8 @@ This repository is a class project for our software engineering course. This rep
 ##Current Project
 
 We are working on a a project named 'Know What You Eat'. The following is the description of our project. You can find the project details on the side-bar.
- 
+
+![](http://www.samtingersoll.com/knowWhatUEat.jpg)
 ## Know What You Eat
 
 This project aims to serve people to learn more about what they are eating in terms of micro and macro nutrients.
