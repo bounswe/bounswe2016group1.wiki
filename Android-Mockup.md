@@ -12,7 +12,7 @@
 
 **Registered user can create a profile page.**
 
-![](https://github.com/bounswe/bounswe2016group1/blob/master/images/profilepage.png)
+![](https://github.com/bounswe/bounswe2016group1/blob/master/images/profilepageand.png)
 
 
 **Registered user can alter food preferences.**
