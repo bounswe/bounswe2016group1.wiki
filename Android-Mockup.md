@@ -1,8 +1,16 @@
 **Unregistered user lands in the home page and system redirects him to the sign-up page.**
 
-![](https://github.com/bounswe/bounswe2016group1/blob/master/images/signup.png)
+![](https://github.com/bounswe/bounswe2016group1/blob/master/images/signupuser.png)
+
+**Unregistered restaurant owner lands in the home page and system redirects him to the sign-up page.**
+
+![](https://github.com/bounswe/bounswe2016group1/blob/master/images/signupres.png)
 
 **Registered user wants to login to the system.**
+
+![](https://github.com/bounswe/bounswe2016group1/blob/master/images/login.png)
+
+**Restaurant owner logins to the system using the same page.**
 
 ![](https://github.com/bounswe/bounswe2016group1/blob/master/images/login.png)
 
@@ -14,11 +22,13 @@
 
 ![](https://github.com/bounswe/bounswe2016group1/blob/master/images/profilepageand.png)
 
+**Restaurant owner can create a profile page.**
+
+![](https://github.com/bounswe/bounswe2016group1/blob/master/images/profilepageres.png)
 
 **Registered user can alter food preferences.**
 
 ![](https://github.com/bounswe/bounswe2016group1/blob/master/images/preferences.png)
-
 
 **This mockup shows the general view of the comment page of a food.**
 
