@@ -1,14 +1,21 @@
-**This mockup shows the general view of recommendation feature of the application.**
+**Unregistered user lands in the home page and system redirects him to the sign-up page.**
+
+![](https://github.com/bounswe/bounswe2016group1/blob/master/images/signup.png)
+
+**Registered user wants to login to the system.**
+
+![](https://github.com/bounswe/bounswe2016group1/blob/master/images/login.png)
+
+**Registered user sees some recommended foods in the home page.**
 
 ![](https://github.com/bounswe/bounswe2016group1/blob/master/images/recommendation.png)
 
-
-**This mockup shows the general view of the profile page of the user.**
+**Registered user can create a profile page.**
 
 ![](https://github.com/bounswe/bounswe2016group1/blob/master/images/profilepage.png)
 
 
-**This mockup shows the general view of the food preference page of the user.**
+**Registered user can alter food preferences.**
 
 ![](https://github.com/bounswe/bounswe2016group1/blob/master/images/preferences.png)
 
