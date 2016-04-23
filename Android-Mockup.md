@@ -1,8 +1,8 @@
-**Unregistered user lands in the home page and system redirects him to the sign-up page.**
+**Unregistered user lands on the home page and system redirects him to the sign-up page.**
 
 ![](https://github.com/bounswe/bounswe2016group1/blob/master/images/signupuser.png)
 
-**Unregistered restaurant owner lands in the home page and system redirects him to the sign-up page.**
+**Unregistered restaurant owner lands on the home page and system redirects him to the sign-up page.**
 
 ![](https://github.com/bounswe/bounswe2016group1/blob/master/images/signupres.png)
 
