@@ -54,5 +54,5 @@
 
 * Mockups
    * [Android Mockup] (Android Mockup)
-   * [Web Mockup] (Registered User Web Mockup)
-   * [Restaurant Owner Mockup] (Restaurant Owner Web Mockup)
+   * [Registered User Web Mockup] (Web Mockup)
+   * [Restaurant Owner Web Mockup] (Restaurant Owner Mockup)
