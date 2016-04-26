@@ -59,4 +59,4 @@
 * Testing
    * [Test Plan] (Test Plan)
    * [Development and Test Setup] (Development and Test Environment Setup)
-   * [Test Server] (ec2-54-191-203-200.us-west-2.compute.amazonaws.com:8080)
+   * [Test Server] (http://ec2-54-191-203-200.us-west-2.compute.amazonaws.com:8080)
