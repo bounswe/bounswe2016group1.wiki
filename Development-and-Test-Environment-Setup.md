@@ -8,3 +8,5 @@ Add https://github.com/bounswe/bounswe2016group1.git as the repository.
 Download and install jdk-8u60 from http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html
 
 Download and install apache-tomcat-8.0.27 from http://tomcat.apache.org/download-80.cgi
+
+Download and install mysql-5.5.46 from http://www.mysql.com/downloads/
