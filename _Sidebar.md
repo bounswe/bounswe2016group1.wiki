@@ -56,3 +56,6 @@
    * [Android Mockup] (Android Mockup)
    * [Registered User Web Mockup] (Web Mockup)
    * [Restaurant Owner Web Mockup] (Restaurant Owner Mockup)
+
+* Testing
+   * [Test Plan] (Test Plan)
