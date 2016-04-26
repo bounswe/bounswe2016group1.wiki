@@ -56,6 +56,7 @@
    * [Android Mockup] (Android Mockup)
    * [Registered User Web Mockup] (Web Mockup)
    * [Restaurant Owner Web Mockup] (Restaurant Owner Mockup)
-   * [Development and Test Setup] (Development and Test Environment Setup)
 * Testing
    * [Test Plan] (Test Plan)
+   * [Development and Test Setup] (Development and Test Environment Setup)
+   * [Test Server] (ec2-54-191-203-200.us-west-2.compute.amazonaws.com:8080)
