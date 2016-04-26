@@ -62,10 +62,14 @@
        1.3.1 All regular users shall be able to make restaurant search by a keyword.
    
        1.3.2 All regular users shall be able to make food search by a keyword.
+  
+       1.3.3 All regular users shall be able to search foods that have calories less than a given amount.
 
-       1.3.3 Search system shall apply a string-match with the name of the food when a food is searched.
+       1.3.4 All regular users shall be able to search foods that have price less than a given amount.
+ 
+       1.3.5 Search system shall apply a string-match with the name of the food when a food is searched.
 
-       1.3.4 Search system shall apply a string-match with the name of the restaurant when a restaurant is searched.
+       1.3.6 Search system shall apply a string-match with the name of the restaurant when a restaurant is searched.
 
  ***
 **Semantic search**
