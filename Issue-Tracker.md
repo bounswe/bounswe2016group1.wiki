@@ -10,6 +10,13 @@ We customized the issue tracker of this repository by adding some labels that ma
 
 * **info**: If you created the new issue just to give information about something related with the project or repository, this label should be used.
 
+* **test passed**: If you tested a feature and all the testcases passed, you should use this label.
+
+* **test failed**: If you tested a feature and one of the the testcases failed, you should use this label.
+
+* **ready to test**: If you implemented a feature and but not tested yet, you can use this label.
+
+* **not tested**: If there are some of the features that are not tested yet but it should have been, you can use this label.
 
 ***
 
