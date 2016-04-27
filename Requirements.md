@@ -124,9 +124,13 @@
 
        1.8.7 The restaurant owners shall be able to create profiles for their restaurants.
    
-       1.8.8 All users can see the registered regular users' profile pages.
+       1.8.8 The restaurant owners shall add a menu to the restaurant's page.
+      
+       1.8.9 The restaurant owners shall add new food/meal to the existing menu.
 
-       1.8.9 Registered user shall be customize the GUI by changing the background color of the GUI.
+       1.8.10 All users can see the registered regular users' profile pages.
+
+       1.8.11 Registered user shall be customize the GUI by changing the background color of the GUI.
 
 ***
 **Data Analysis**
