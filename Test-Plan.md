@@ -22,10 +22,15 @@ New labels are added to the issue system to be able to track testing situation o
 
 ***
 
-**Conventions**
+**Conventions and Additional Notes**
 
-All the conventions used in testing should be listed here. 
+Our initial test plan is mostly designed for the content creation and search functionalities of the project since these are the core features of the project. The test cases  for more trivial functionalities (login, registration etc.) shall be added to the plan as we start developing the project.
 
+* Github system will be used to inform the other members of the group about testing.
+
+* Members will use the labels associated with the testing while creating an issue about testing.
+
+   
 ***
 
 
