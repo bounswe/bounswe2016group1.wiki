@@ -63,4 +63,4 @@
    * [Test Server] (http://ec2-54-191-203-200.us-west-2.compute.amazonaws.com:8080)
 
 * Semantic Search Project
-   * [Submisson Page](Assignment 6 Individual Project)
+   * [Submisson Page](Assingment 6 Individual Project)
