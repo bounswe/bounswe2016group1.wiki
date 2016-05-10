@@ -10,9 +10,11 @@ Submissions
 
 * Name: Kaan Bulut Tekelioğlu  ID: 2012400222
 
-  Project Link:
+  Project: City Search System. Allows users to search cities by name, country and/or population. Users can enter a substring of city and/or country names. They can also put upper and/or lower limits on population. They can sort the result in any order. The results will be saved to a database if they choose to save any. 
 
-  Notes:
+  Project Link:  [CitySearch](http://ec2-54-200-141-143.us-west-2.compute.amazonaws.com:8080/CitySearch)
+
+  Notes: Source code, documentation and test code can be found in the repository.
 
 * Name: Selim Abenyakar  ID: 2012400
 
