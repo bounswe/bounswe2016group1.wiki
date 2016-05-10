@@ -34,11 +34,11 @@ Submissions
 
   Notes:
 
-* Name: Mert Çıkla  ID: 20124000
+* Name: Mert Çıkla  ID: 2015700039
 
-  Project Link:
+  Project Link: [Home Page](http://ec2-54-200-141-143.us-west-2.compute.amazonaws.com:8080/movies/MainServlet)
 
-  Notes:
+  Notes: Allows users to search movies that have won Best Picture in Oscars by their main subject. Orders results so that most popular Main Movie Subjects are displayed on top of results. User can save their main subject IDs to local db and then search for all the movies that won best picture that are themed with their chosen main subjects.
 
 * Name: Taha  ID: 
 
