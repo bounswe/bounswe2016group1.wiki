@@ -30,7 +30,7 @@ Submissions
 
 * Name: Şahin Batmaz  ID: 2012400117
 
-  Project Link:
+  Project Link: [Home Page](http://ec2-54-200-141-143.us-west-2.compute.amazonaws.com:8080/musics/MainServlet)
 
   Notes: Allows searching for best-seller digital singles. User can enter singer name, single name and the publication year information. Substrings are counted and uppercase or lowercase do not affect. Result is determined by the highest match between keywords and data. A user name required to use the system. Users can save selected records if they wish and they can see what they selected before. 
 
