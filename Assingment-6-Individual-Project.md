@@ -32,7 +32,7 @@ Submissions
 
   Project Link:
 
-  Notes:
+  Notes: Allows searching for best-seller digital singles. User can enter singer name, single name and the publication year information. Substrings are counted and uppercase or lowercase do not affect. Result is determined by the highest match between keywords and data. A user name required to use the system. Users can save selected records if they wish and they can see what they selected before. 
 
 * Name: Mert Çıkla  ID: 2015700039
 
