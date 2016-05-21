@@ -6,7 +6,7 @@ End time :   7.55 pm
 
 Participants: Batuhan Tuna, Selim Abenyakar, Mert Çıkla , Taha Küçükkatırcı , Kaan Bulut Tekelioğlu, Güneykan Özgül, Șahin Batmaz.
 
-* We read the assignment description.
+* We read the test plan assignment description.
 
 * We search and analyse the test plan structure.
 
