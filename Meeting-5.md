@@ -12,13 +12,21 @@ Participants: Batuhan Tuna, Selim Abenyakar, Mert Çıkla , Taha Küçükkatırc
 
 * We talk about the convention that we will follow in our projects.
 
-* We decide our topics.
-Güneykan : books
-Șahin : musics
-Batuhan : countries
-Selim : drugs
-Taha : episodes of braking bad
-Kaan : cities
-Mert : movies
+* We decide our topics.  
+
+Güneykan : books. 
+
+Șahin : musics. 
+
+Batuhan : countries. 
+
+Selim : drugs. 
+
+Taha : episodes of braking bad. 
+
+Kaan : cities. 
+
+Mert : movies. 
+
 
 * We analyse the steps of the project (run software correctly, use MySql, get SPARQL queries, implement project, use GitHub, use Tomcat, deploy to AWS).
