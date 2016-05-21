@@ -16,15 +16,15 @@ Participants: Batuhan Tuna, Selim Abenyakar, Mert Çıkla , Taha Küçükkatırc
 
 **Responsibility List:**
 
-* Kaan : 
+* Kaan : Test for creating a restaurant profile page and test for replying a comment.
  
-* Batuhan : 
+* Batuhan : Test for string search and test for user preference.
 
-* Selim : 
+* Selim : Test for commenting and test for user profile page.
  
-* Güneykan : 
+* Güneykan : Test for semantic search and test for numerical search.
 
-* Taha :  
+* Taha :  Test for adding a menu and test for adding a food.
 
 * Mert : Statistics test for how many people ate a specific food
 
