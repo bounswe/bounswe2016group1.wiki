@@ -26,6 +26,7 @@
 * [Team Meeting #2](Week-2-Meeting-Minutes)
 * [Team Meeting #3](Meeting 3)
 * [Team Meeting #4](Meeting 4)
+* [Team Meeting #5](Meeting 5)
 * [Customer Meeting #1](Customer-Meeting-%231)
 
 ###Project
