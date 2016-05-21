@@ -6,7 +6,7 @@ End time :   8.01 pm
 
 Participants: Batuhan Tuna, Selim Abenyakar, Mert Çıkla , Taha Küçükkatırcı , Kaan Bulut Tekelioğlu, Güneykan Özgül, Șahin Batmaz.
 
-* We read analyse the individual project description.
+* We read and analyse the individual project description.
 
 * We look through the software that we will use (Java, Eclipse, jdk, GitHub, MySql, Tomcat) .
 
